@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  @apply bg-background text-foreground antialiased;
+}
+
+.container-page {
+  @apply mx-auto max-w-6xl px-4;
+}
+
+.section {
+  @apply py-16 md:py-24;
+}
+
+.prose-min {
+  @apply leading-relaxed text-subtle;
+}
+
+a {
+  @apply underline-offset-4 hover:underline;
+}
+
+/* Focus visible */
+*:focus-visible {
+  outline: 2px solid #e5e7eb;
+  outline-offset: 2px;
+}
+
+/* Cards */
+.card {
+  @apply rounded-xl border border-border bg-card shadow-sm;
+}
+
+/* Buttons */
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-5 py-2 text-sm font-medium transition-colors focus-visible:outline-none disabled:opacity-60;
+}
+.btn-primary {
+  @apply bg-white text-black hover:bg-subtle;
+}
+.btn-ghost {
+  @apply bg-transparent text-white hover:bg-muted border border-border;
+}
+
+/* Badges */
+.badge {
+  @apply inline-flex items-center rounded-full border border-border px-2.5 py-0.5 text-xs text-subtle;
+}
+
+/* Grid helpers */
+.grid-auto {
+  @apply grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3;
+}
+
+/* Header blur */
+.header-blur {
+  @apply supports-[backdrop-filter]:bg-black/50 bg-black/70 backdrop-blur-md;
+}

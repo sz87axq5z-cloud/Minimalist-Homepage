@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build artifacts
+dist/
+
+# Env files
+.env*
+!.env.example
+
+# Vercel
+.vercel/
+
+# macOS
+.DS_Store

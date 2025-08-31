@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="28" fill="#0a0a0a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round">
+    <path d="M64 168 L128 64 L192 168" />
+    <path d="M96 168 H160" />
+  </g>
+  <text x="50%" y="214" dominant-baseline="middle" text-anchor="middle" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="22">Minimalist</text>
+</svg>
